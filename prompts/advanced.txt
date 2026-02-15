@@ -1,0 +1,11 @@
+Provide a detailed and well-structured explanation of {topic}.
+
+Target Audience Level: {level}
+
+Output Format:
+{format_type}
+
+Include:
+- Technical insights
+- Practical examples
+- Clear explanation
